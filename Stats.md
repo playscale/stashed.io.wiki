@@ -16,7 +16,8 @@ Number of cache miss for job requests.
 
 ### Job unsupported
 Number of jobs that were discarded because not supported.
-Currently, this happens when using PDB and PCH at the same time.
+
+Currently, this only happens when using PDB and PCH at the same time.
 We support PDB and PCH individually but not both.
 
 ## Blobs
