@@ -1,2 +1,3 @@
 - [[Home]]
     - [[Getting Started]]
+    - [[Dashboard Stats|Stats]]
