@@ -5,7 +5,7 @@ A job is a compilation request. A command line like:
 cl /c a.cpp b.cpp
 ```
 creates 2 jobs:
-* one of a.cpp 
+* one for a.cpp 
 * one for b.cpp
 
 ### Job hit
