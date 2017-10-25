@@ -19,6 +19,7 @@ Number of jobs that were discarded because not supported.
 
 Currently, this only happens when using PDB and PCH at the same time.
 We support PDB and PCH individually but not both.
+Caching is disabled but the compilation will still benefit automatic multithreading.
 
 ## Blobs
 
