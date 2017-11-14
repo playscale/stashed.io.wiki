@@ -29,6 +29,8 @@ Other unsupported options include:
 
 and options that generate no output like /Zs (syntax check only)
 
+The [statistics page in the dashboard](http://127.0.0.1:39080/#/stats) will list a running count of unsupported jobs. To improve performance modify the build system to exclude the use of parameter combinations that force Stashed to abandon caching work. 
+
 ## Blobs
 
 Blobs represent any compilation outputs: `.obj`, `.pch`, `.pdb` files.
