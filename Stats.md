@@ -22,7 +22,7 @@ Using PDB's and PCH's individually are supported, but not both options simultane
 In this scenario, caching is disabled but compilation will still benefit from automatic multi-threading and the correct output will be generated.
 
 Other unsupported options include:
-- /ZI: generating PDBs for edit and continue. This often does not work well for projects of any complexity and using /Zi or /Z7 is prefferred.
+- /ZI: generating PDBs for edit and continue. This often does not work well for projects of any complexity and using /Zi or /Z7 is preferred.
 - /Fi: set pre-processed output file
 - /Fm: create a map file
 - /FR: generate a browse file
