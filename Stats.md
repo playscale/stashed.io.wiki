@@ -11,6 +11,9 @@ creates 2 jobs:
 ### Job hit
 The number of cache hits for job requests.
 
+### Job hit remote
+Similar to job hit, except this counter increments when a job was resolved using the distributed Stash.
+
 ### Job miss
 The number of cache misses for job requests.
 
@@ -45,6 +48,9 @@ would request 2 blobs:
 
 ### Blob Hit
 The number of cache hits for blob requests
+
+### Blob hit remote
+Similar to blob hit, except this counter increments when a blob was fetched from the distributed Stash.
 
 ### Blob Miss
 The number of cache misses for blob requests
