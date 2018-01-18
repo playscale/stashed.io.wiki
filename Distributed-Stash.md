@@ -1,11 +1,11 @@
 ### Summary
-The latest release (1.4.0 January 2018) includes support for distributed Stashing so the entire team benefits from using Stashed. It is a zero-configuration setup. Services on the local sub-net discover each other and coordinate sharing jobs and their results.
+The latest release [(1.4.0 January 2018)](https://stashed.io/download) includes support for distributed Stashing so the entire team benefits from using [Stashed](https://stashed.io). It is a zero-configuration setup. Services on the local sub-net discover each other and coordinate sharing jobs and their results.
 
 ### Scenarios
 The benefit for a single programmer switching between branches is obvious. Using a distributed Stashed network extends that value not just to other programmers, but to an entire team that needs builds quickly for design and testing iteration.
 
 #### Humans
-Alice and Bob are developers on the same project, sharing the same office network. Alice grabs a new library to be built with the rest of the project. When Alice finishes a local build with the library integrated with the project, she commits her changes to source control. Her fresh build of the code-base ran for over 30 minutes.
+[Alice and Bob](https://youtu.be/KAVcyNsB5q0) are developers on the same project, sharing the same office network. Alice grabs a new library to be built with the rest of the project. When Alice finishes a local build with the library integrated with the project, she commits her changes to source control. Her fresh build of the code-base ran for over 30 minutes.
 
 It's getting close to lunch time, but Bob just retrieved the latest code to merge before committing his own changes. Without a distributed Stash, Bob would probably be looking at another 30 minutes of build time thanks to the new library Alice pushed. However, with a distributed Stash, Bob will benefit from the work that Alice finished earlier, and Bob's local Stashed service can retrieve the results from Alice's Stash quickly. Bob's build is done in a few minutes instead of over half an hour.
 
