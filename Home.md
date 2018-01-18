@@ -2,3 +2,4 @@
 
 * [[Getting Started]]
 * [[Dashboard Stats|Stats]]
+* [[Distributed Stash]]
