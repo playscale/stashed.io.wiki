@@ -14,7 +14,7 @@ There are 2 options to fix this.
 
 ### Option 1 (recommended): Enable enterprise roots
 
-This will enable all certificates coming from the machine local certificate store (which is the default on other browsers).
+This will enable all certificates coming from the machine local certificate store, which is the default on other browsers.
 
 #### Steps
 * Open the URL `about:config`
@@ -27,7 +27,7 @@ This will enable all certificates coming from the machine local certificate stor
 ### Option 2: Import Playscale certificate to Firefox store
 
 This will only enable Playscale certificate.
-The downside is that you will need to manually update/remove the certificate when updating/uninstalling Stashed.
+The downside is that you might need to manually update/remove the certificate when updating/uninstalling Stashed.
 
 #### Steps
 * Open the URL `about:preferences#privacy`
