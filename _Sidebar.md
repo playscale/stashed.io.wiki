@@ -1,4 +1,7 @@
-- [[Home]]
-    - [[Getting Started]]
-    - [[Dashboard Stats|Stats]]
-    - [[Distributed Stash]]
+* Docs
+  * [[Getting Started]]
+  * [[Dashboard Stats|Stats]]
+* Features
+  * [[Distributed Stash]]
+* FAQ
+  * [[Firefox]]
