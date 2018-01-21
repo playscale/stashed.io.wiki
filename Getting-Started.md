@@ -13,3 +13,5 @@
 - You should receive an email with a link.
 - Click that link
 - Done :)
+
+If you are using Firefox, please read [[Firefox]].
