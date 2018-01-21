@@ -2,7 +2,7 @@
 When opening the Logs tab on the dashboard, you might see this error:
 
 ```diff
-- ERROR	Service seems down. Please check https://github.com/playscale/stashed.io/wiki/Firefox
+- ERROR	Stashed service seems down. Please check https://github.com/playscale/stashed.io/wiki/Firefox
 ```
 
 To communicate with Stashed service, the Dashboard uses HTTPS which requires a valid certificate from the service.
