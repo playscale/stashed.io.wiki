@@ -1,7 +1,7 @@
-* Docs
+* [[Docs|Home#Docs]]
   * [[Getting Started]]
   * [[Dashboard Stats|Stats]]
-* Features
+* [[Features|Home#Features]]
   * [[Distributed Stash]]
-* FAQ
+* [[FAQ|Home#FAQ]]
   * [[Firefox]]
