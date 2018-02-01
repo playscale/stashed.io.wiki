@@ -1,6 +1,7 @@
 * [[Docs|Home#Docs]]
   * [[Getting Started]]
   * [[Dashboard Stats|Stats]]
+  * [[PDB and PCH generation]]
 * [[Features|Home#Features]]
   * [[Distributed Stash]]
 * [[FAQ|Home#FAQ]]
