@@ -21,7 +21,7 @@ Let's take a simple project hierarchy.
 
 We can see there are 2 `project.pdb` files. The one in the `obj` folder is made by `cl.exe`, the other one by `link.exe`.
 
-To build `output/project.pdb`, the linker can collect debug information from `obj/project.pdb` or from the object files themselves.
+To build `output/project.pdb`, the linker collects debug information from `obj/project.pdb` and/or from the object files themselves.
 
 ## Caching support
 
