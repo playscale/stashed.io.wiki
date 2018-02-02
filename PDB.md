@@ -75,4 +75,4 @@ The project hierarchy will look like that.
 
 Linking time and memory usage is reduced as less files need to be opened.
 
-The project will have a full PDB that can be shipped for debug builds.
+The project will still have a full PDB that can be shipped for debug builds.
