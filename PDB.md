@@ -25,7 +25,7 @@ To build `output/project.pdb`, the linker can collect debug information from `ob
 
 ## Caching support
 
-When compiling, both cpp files (`a.cpp`, `b.cpp`) will output their debug information into the same PDB file (`obj/project.pdb`). When multi-threading builds, it requires to use [`/FS`](https://docs.microsoft.com/en-us/cpp/build/reference/fs-force-synchronous-pdb-writes) so that writes to the shared PDB file are streamlined.
+When compiling, both cpp files (`a.cpp`, `b.cpp`) will output their debug information into the same PDB file (`obj/project.pdb`). When multi-threading builds, it requires to use [`/FS`](https://docs.microsoft.com/en-us/cpp/build/reference/fs-force-synchronous-pdb-writes) so that writes to the shared PDB file are streamlined through `mspdbsrv.exe`.
 
 This is a bottleneck for caching as we cannot store individual PDB bits for each cpp files.
 
