@@ -46,7 +46,7 @@ To solve this, Stashed will rewrite the command lines to generate the following 
 
 Now that there is one PDB per object file, the build can be easily cached and multithreaded.
 
-The final `output/project.pdb` will still be correctly build as it automatically fetches debug information for each object from its corresponding individual PDB file.
+The final `output/project.pdb` will still be correctly built as it automatically fetches debug information for each object from its corresponding individual PDB file.
 
 That makes the trick completely transparent.
 
