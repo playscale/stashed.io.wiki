@@ -9,4 +9,4 @@
 * [[Distributed Stash]]
 
 ### FAQ
-* [[Firefox]]
+* [[Firefox shows that Stashed service is not running|Firefox]]
