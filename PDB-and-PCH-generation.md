@@ -9,5 +9,7 @@ It is recommended that projects use C7 (COFF format) debug information using the
 ### What about PDBs?
 Using /Z7 for source files will still generate the debug information needed by link.exe. When link.exe /debug is invoked, the PDB files are still generated for the project. This combination simply does not use the pdbserver internal service but instead stores the debug symbols with each object file.
 
+For more details, see [[PDB]] on the wiki.
+
 #### Microsoft's Documentation
 More information can be found in Microsoft's [[linker documentation]](https://docs.microsoft.com/en-us/cpp/build/reference/debug-generate-debug-info)
