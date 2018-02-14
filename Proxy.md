@@ -4,7 +4,7 @@ Stashed needs to communicate with the outside world for two tasks.
 
 * Sign-Up and License retrieval
 
-This happens when you enter your email to sign up the first time, and whenever your license token expires. It is possible to sign up on a different machine and manually enter the license key in the dashboard of an offline machine.
+This happens when you enter your email to sign up the first time, and whenever your license token expires. It is possible to sign up on a different machine with internet access and manually enter the license key in the dashboard of an offline machine.
 
 * Version update
 
