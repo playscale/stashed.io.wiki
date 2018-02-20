@@ -7,3 +7,4 @@
 * [[FAQ|Home#FAQ]]
   * [[Firefox]]
   * [[PDB]]
+  * [[Proxy]]
