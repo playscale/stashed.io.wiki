@@ -14,6 +14,7 @@ Continuous integration systems are a modern must-have. They create builds, run a
 
 ### Current Requirements
 The first release does impose a few restrictions for sharing Stashed results
+  * Same paths for source code on all participating nodes
 
   * The version of Visual Studio needs to reside in the same location on remote services for the local service to fetch Stashed results
   * The project directory must also reside in the same location on remote services for the local service to fetch results
