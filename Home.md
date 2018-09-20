@@ -4,6 +4,7 @@
 * [[Getting Started]]
 * [[Dashboard Stats|Stats]]
 * [[PDB and PCH generation]]
+* [[REST Front End Control]]
 
 ### Features
 * [[Distributed Stash]]
