@@ -2,6 +2,7 @@
   * [[Getting Started]]
   * [[Dashboard Stats|Stats]]
   * [[PDB and PCH generation]]
+  * [[REST Front End Control]]
 * [[Features|Home#Features]]
   * [[Distributed Stash]]
 * [[FAQ|Home#FAQ]]
