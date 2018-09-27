@@ -7,15 +7,15 @@ of local storage space avaialble for use as a build cache.
 
 ## RESTful pattern of use
 
-The API endpoint to access query and control for front ends is located at
+The API endpoint to access query and control for caches is located at
 `/api/caches`.
 
 ```shell
 curl -s -X <operation> -k <url>
 ```
 
-All operations will return a json formatted object representing the
-front ends affected.
+All mutating operations return an empty json object. The GET operation
+returns a list of caches on the host.
 
 ## Examples
 
